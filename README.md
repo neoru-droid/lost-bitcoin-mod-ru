@@ -30,7 +30,7 @@ To remove the mod, delete `winhttp.dll` (and `LostBitcoin_CryptoScanner.ini` if 
 ### Cheat Table (`.CT`) & Starter Save
 
 - **`.CT` table (`RU / EN`):** runs in Cheat Engine 7.5+ on a clean game without extra DLLs, with clean restore on uncheck.
-- **Starter save (`save.json`):** `250,000` coins, `25` keys, core tools and factory elevator unlocked, heap untouched, Bitcoin stick still hidden, achievements empty. Copy into `%USERPROFILE%\AppData\LocalLow\DefaultCompany\Scrap Fortune\`.
+- **Starter save (`save.json`):** `250,000` coins, `25` keys, core tools and factory elevator unlocked, heap untouched, Bitcoin stick still hidden, achievements empty. Press `Win+R`, open `%USERPROFILE%\AppData\LocalLow\DefaultCompany\Scrap Fortune\` (create the folder if missing), and copy `save.json` there.
 
 ---
 
@@ -65,4 +65,4 @@ To remove the mod, delete `winhttp.dll` (and `LostBitcoin_CryptoScanner.ini` if 
 ### Таблица Cheat Engine (`.CT`) и стартовое сохранение
 
 - **`.CT` таблица (`RU / EN`):** работает в Cheat Engine 7.5+ на чистой игре без сторонних DLL, скрипты откатывают байты при снятии галочки.
-- **Стартовое сохранение «Фабрика и капитал» (`save.json`):** `250 000` монет, `25` ключей, открыты стартовые инструменты и лифт на заводскую площадку, куча хлама нетронута, главная флешка на месте, список достижений пуст. Скопируй `save.json` в `%USERPROFILE%\AppData\LocalLow\DefaultCompany\Scrap Fortune\`.
+- **Стартовое сохранение «Фабрика и капитал» (`save.json`):** `250 000` монет, `25` ключей, открыты стартовые инструменты и лифт на заводскую площадку, куча хлама нетронута, главная флешка на месте, список достижений пуст. Нажми `Win+R`, открой `%USERPROFILE%\AppData\LocalLow\DefaultCompany\Scrap Fortune\` (создай папку, если её нет) и скопируй туда `save.json`.

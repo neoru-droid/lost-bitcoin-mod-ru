@@ -2,7 +2,7 @@
 
 **[Русский ↓](#user-content-ru)**
 
-> **[Live demo & downloads on neoru-droid.github.io](https://neoru-droid.github.io/en/games/lost-bitcoin/)**
+> **[Live demo & downloads on neoru-droid.com](https://neoru-droid.com/en/games/lost-bitcoin/)**
 >
 > Mirror: [GitHub Releases](https://github.com/neoru-droid/lost-bitcoin-mod-ru/releases/latest) · [Boosty](https://boosty.to/cd_tixo/posts/da275410-841f-4ae0-8028-dfcd329966a1)
 
@@ -37,7 +37,7 @@ To remove the mod, delete `winhttp.dll` (and `LostBitcoin_CryptoScanner.ini` if 
 <a id="user-content-ru"></a>
 ## Lost Bitcoin - Крипто-сканер старателя (RU / EN)
 
-> **[Живое демо и файлы на neoru-droid.github.io](https://neoru-droid.github.io/games/lost-bitcoin/)**
+> **[Живое демо и файлы на neoru-droid.com](https://neoru-droid.com/games/lost-bitcoin/)**
 >
 > Зеркало: [GitHub Releases](https://github.com/neoru-droid/lost-bitcoin-mod-ru/releases/latest) · [Boosty](https://boosty.to/cd_tixo/posts/da275410-841f-4ae0-8028-dfcd329966a1) · [Telegram (резерв)](https://t.me/neoru_droid)
 
